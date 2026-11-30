@@ -1,6 +1,6 @@
 ﻿using Decompositioning.Exercise_9.Products;
 
-namespace Decompositioning.Exercise_9;
+namespace Decompositioning.Exercise_9.Services;
 
 public class ProductLoanService
 {
