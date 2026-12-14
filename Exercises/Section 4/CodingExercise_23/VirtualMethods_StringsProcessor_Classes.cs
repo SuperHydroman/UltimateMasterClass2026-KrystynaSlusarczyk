@@ -2,7 +2,7 @@
 
 namespace Coding.Exercise
 {
-    public partial class Exercise
+    public class Exercise23
     {
         public List<string> ProcessAll(List<string> words)
         {

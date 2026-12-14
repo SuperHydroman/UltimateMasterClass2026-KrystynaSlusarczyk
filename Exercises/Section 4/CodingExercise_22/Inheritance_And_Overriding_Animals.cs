@@ -2,7 +2,7 @@
 
 namespace Coding.Exercise
 {
-    public partial class Exercise
+    public class Exercise22
     {
         public List<int> GetCountsOfAnimalsLegs()
         {
