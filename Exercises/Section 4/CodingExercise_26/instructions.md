@@ -1,16 +1,15 @@
-﻿"is" operator and null object -NumericTypesDescriber class
-Implement the Describe method from the NumericTypesDescriber class.
+﻿# Extension methods - List extensions
+Create an **extension method** for the List<int> type called **TakeEverySecond**.
 
-This method takes any object as a parameter. If this object is any of the int, double, or decimal types, it should return the type's name and the object value as a string. If the input is a different type, this method should return null.
+This method should return a new List of ints with every second element from the input list.
 
+For example:
+* **for input  { 1, 5, 10, 8, 12, 4, 5 }, the result shall be { 1, 10, 12, 5 }**
+* **for input  { 1, 5, 10, 8, 12, 4, 5, 6 }, the result shall be { 1, 10, 12, 5 }**
+* **for input  { 1 } , the result shall be { 1 }**
+* for **empty** input, the result shall be **empty**
+* don't handle the **null** input in any way (let it throw an exception)
 
+It must be possible to call this method like this:
 
-Depending on the type of input, the Describe method should behave as follows:
-
-for ints, the result will be, for example, "Int of value 5"
-
-for doubles, the result will be, for example, "Double of value 5.6"
-
-for decimals, the result will be, for example, "Decimal of value 5.7"
-
-for any other type, the result shall be null
+<img src="https://img-c.udemycdn.com/redactor/raw/coding_exercise_instructions/2023-03-21_18-23-00-c6004dcc525bb8edebc69e81738daf2a.PNG">

@@ -1,16 +1,23 @@
-﻿"is" operator and null object -NumericTypesDescriber class
-Implement the Describe method from the NumericTypesDescriber class.
+﻿# Abstract methods - Shapes
+The purpose of the exercise is to make the **GetShapesAreas** method work.
 
-This method takes any object as a parameter. If this object is any of the int, double, or decimal types, it should return the type's name and the object value as a string. If the input is a different type, this method should return null.
+<img src="https://img-c.udemycdn.com/redactor/raw/coding_exercise_instructions/2023-03-21_07-41-52-451302f5ca9f60e11765cf7c2a68a111.PNG">
+
+This method takes a collection of **Shapes**, and returns a collection of their **areas** as doubles.
 
 
 
-Depending on the type of input, the Describe method should behave as follows:
+A Shape's **area** is a **double** number, so a floating-point numeric type. For example, we can use doubles like this:
 
-for ints, the result will be, for example, "Int of value 5"
+**double someNumber = 10.05;**
 
-for doubles, the result will be, for example, "Double of value 5.6"
 
-for decimals, the result will be, for example, "Decimal of value 5.7"
 
-for any other type, the result shall be null
+**Your task is to:**
+
+1. Add the **abstract Shape class** in such a way that it can be used in the **GetShapesAreas** method 
+2. Finish the implementations of the **Square, Rectangle, and Circle** classes so that each has the **CalculateArea** method that can be used in **GetShapesAreas** method
+
+
+
+To calculate the area of a circle, we will need the PI number. We can access it using the Math.PI constant.
